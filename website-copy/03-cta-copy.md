@@ -1,51 +1,74 @@
-# CTA Sections – Writer's Café, Egmore
+# Writer's Café – Website CTA Sections
 
-> Proposed portfolio copy, not official copy approved by Writer's Café. Verify destinations and contact information before a live launch.
+**Business:** Writer's Café  
+**Location:** Egmore, Chennai  
+**Page:** Website Call-to-Action Sections  
+**Brand Voice:** Modern, Professional and Friendly  
+**Version:** Revised Prompt Test – Round 2
+
+---
 
 ## 1. Visit CTA
 
-### Your next favourite café spot is waiting.
+### Your Next Café Visit Starts Here
 
-Take a break from the everyday and spend some time at Writer's Café, Egmore. Whether you're catching up with friends or enjoying a relaxed café visit, we'd love to welcome you.
+Looking for a place to enjoy a meal or take a break? Visit Writer's Café in Egmore, Chennai, and explore its menu.
 
-**Primary button:** Visit Us
+**Primary Button:** Find Us in Egmore
 
-**Destination:** Google Maps directions / location page  
-https://www.google.com/maps/search/?api=1&query=Writer%27s+Cafe+55%2F22+Dr+P.V.+Cherian+Crescent+Egmore+Chennai
+**Button Destination:** Google Maps directions link – requires final confirmation.
 
-**Listed address:** No. 55/22, Dr. P.V. Cherian Crescent Road, Egmore, Chennai, Tamil Nadu 600008.
+**Optional Secondary Button:** Explore Our Menu
 
-**Conversion goal:** Encourage visitors to plan a physical visit.
+**Conversion Goal:** Encourage visitors to find the café's location and plan a visit.
 
-## 2. Menu CTA
+---
 
-### Something delicious is on the menu.
+## 2. Menu / Offerings CTA
 
-From baked treats and breakfast favourites to pizzas, pasta and refreshing beverages, explore the menu and find something you'll love.
+### Find Something to Enjoy
 
-**Primary button:** Explore Our Menu
+From bakery and breakfast options to pizzas, pasta, desserts and beverages, explore the menu at Writer's Café, Egmore.
 
-**Destination:** Egmore menu listing  
-https://www.zomato.com/chennai/writers-cafe-egmore/menu
+**Primary Button:** Explore Our Menu
 
-**Conversion goal:** Help visitors explore available offerings before visiting.
+**Button Destination:** Third-party menu listing. Confirm the current link before publication.
+
+**Optional Secondary Button:** Visit the Café
+
+**Conversion Goal:** Encourage visitors to browse the menu categories and consider a visit.
+
+---
 
 ## 3. Contact CTA
 
-### We'd love to hear from you.
+### Have a Question? Get in Touch.
 
-Have a question before your visit? Get in touch with Writer's Café and speak with the team.
+Need to check something before visiting? Contact Writer's Café using the listed phone number.
 
-**Primary button:** Call Us
+**Phone:** +91 44 4851 5100
 
-**Listed phone:** +91 44 4851 5100  
-**Telephone link:** `tel:+914448515100`
+**Primary Button:** Call Us
 
-**Conversion goal:** Make it easier for visitors to contact the business.
+**Button Destination:** tel:+914448515100
 
-## Implementation checks
+**Optional Secondary Button:** Explore Our Menu
 
-- Confirm the listed phone number with the Egmore branch.
-- Confirm the address and map pin.
-- Test the menu URL and check that it refers to the Egmore branch.
-- Confirm whether the business prefers a phone CTA or an official contact-page CTA.
+**Conversion Goal:** Make it easier for visitors to contact the café directly.
+
+---
+
+## CTA Flow
+
+**VISIT → EXPLORE → CONTACT**
+
+Each section gives visitors a distinct next step.
+
+## Verification Notes
+
+- Confirm the phone number directly with the business.
+- Confirm the map destination.
+- Verify whether an official menu URL is available.
+- Test all button destinations before publication.
+
+**Status:** Revised draft generated. Final business verification pending.
