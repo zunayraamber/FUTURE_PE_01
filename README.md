@@ -56,12 +56,33 @@ writers-cafe-ai-website-copy/
 6. Test different tones and refine the brand voice.
 7. Organise the prompts, outputs, research notes and evaluation in this repository.
 
-## Tools
+## Tools Used
 
-- ChatGPT / Claude / Gemini – prompt development and copy generation
-- Google Docs / Microsoft Word – drafting and documentation
-- GitHub – version control and portfolio presentation
-- Lovable / Framer AI – optional website mock-up or implementation
+- **ChatGPT:** Used for prompt development, website copy generation, tone refinement and evaluation.
+- **GitHub:** Used to organise, document and publish the project repository.
+
+## Prompt Engineering Logic
+
+The project uses a structured prompt framework to generate website copy in three stages:
+
+1. **Homepage Prompt:** Defines the business context, target audience, website objective and brand voice before generating the homepage sections and calls to action.
+2. **Services Prompt:** Uses verified business offerings to organise services into clear categories and create customer-focused descriptions.
+3. **CTA Prompt:** Creates three action-focused sections — Visit, Menu and Contact — with clear button labels and appropriate destinations.
+
+Each prompt includes writing instructions, output requirements and factual accuracy safeguards to reduce invented business information.
+
+## Testing and Evaluation
+
+The generated copy was reviewed for:
+
+- Clarity and readability
+- Brand voice consistency
+- Customer-friendly language
+- Relevance to the selected business
+- Conversion-focused messaging
+- Factual accuracy and verification needs
+
+The tone variations were compared qualitatively. The selected voice is modern, professional and friendly, with a subtle creative touch.
 
 ## Important publishing checks
 
