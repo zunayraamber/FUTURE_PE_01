@@ -35,5 +35,14 @@ Create clear, engaging and conversion-focused homepage copy for this business.
 - If information is missing, use a clearly marked placeholder or ask for clarification.
 - Make button labels action-oriented.
 
+### Additional Quality Control Rules
+
+- Use only information relevant to the specified business.
+- Never include unrelated business names, external restaurant listings, image-search results or competitor information in the generated copy.
+- Do not invent products, services, prices, facilities or customer experiences.
+- Use verified business information wherever possible.
+- If information is unavailable, identify it as requiring verification instead of guessing.
+- Ensure the final output is clean, professional and ready for website use.
+  
 ### Output format
 Present each section with a heading, website-ready copy and suggested CTA text. Add a short note identifying any facts that need verification before publication.
