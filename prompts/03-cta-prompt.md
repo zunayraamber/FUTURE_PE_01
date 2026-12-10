@@ -49,6 +49,20 @@ Create persuasive, clear and customer-friendly Call-to-Action (CTA) sections tha
 - Do not invent offers, discounts, opening hours, menu items, contact details or testimonials.
 - Clearly mark unverified information as a placeholder.
 
+### Additional Quality Control Rules
+
+- Create CTAs using only verified business information.
+- Never invent phone numbers, email addresses, website URLs, menu links, map locations or booking links.
+- Clearly distinguish official business links from third-party listings.
+- Do not present unverified contact details or destinations as confirmed.
+- Ensure every CTA has one specific purpose and one clear action.
+- Use concise, natural and customer-friendly button labels.
+- Avoid repetitive headlines and generic promotional language.
+- Do not make promises about availability, reservations, offers or customer experiences unless verified.
+- Keep the brand voice consistent with the other website pages.
+- If a destination cannot be verified, mark it as requiring verification instead of creating a link.
+- Ensure the final CTAs are clean, professional and ready for website implementation.
+  
 ### Output format for each CTA
 - Section heading
 - Supporting paragraph
