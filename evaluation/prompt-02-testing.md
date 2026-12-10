@@ -54,3 +54,35 @@ The initial output demonstrated that the prompt could organise a café's offerin
 ## 6. Conclusion
 
 Prompt 02 demonstrates how AI can transform business offering information into structured, customer-friendly website content while maintaining accuracy and consistency.
+---
+
+## 7. Revised Prompt Testing – Round 2
+
+**Testing status:** Completed
+
+The revised prompt was executed again using Writer's Café, Egmore, Chennai, as the business case study.
+
+### Improvements Observed
+
+- Offerings were organised into clear menu categories.
+- Unsupported individual menu items were avoided.
+- Unrelated business references were not included.
+- Unverified details were identified for confirmation.
+- Descriptions remained customer-friendly and easy to scan.
+- The brand voice was consistent with the homepage.
+
+### Remaining Improvements
+
+- Current availability of individual menu items needs confirmation.
+- The business should confirm which categories are currently offered.
+- Official menu and website links require verification.
+- More verified business information could make the descriptions more distinctive.
+
+### Final Assessment
+
+The revised prompt generated a clearer and more controlled offerings page.
+
+The additional quality control rules helped reduce unsupported menu claims and improve the accuracy of the generated content.
+
+**Round 2:** Completed.  
+**Publication:** Final business verification pending.
