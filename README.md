@@ -1,103 +1,194 @@
 # AI Website Copy Generator – Writer's Café
 
-A prompt-engineering and website-copywriting case study for **Writer's Café, Egmore, Chennai**.
+## Project Overview
 
-> **Portfolio case study disclaimer:** This is an independent educational project. It is not commissioned by, affiliated with, or approved by Writer's Café. The copy is proposed alternative website content, not the business's official wording.
+This project explores how AI-powered prompt engineering can be used to create structured, customer-focused website copy for local businesses.
 
-## Project objective
+The project uses **Writer's Café, Egmore, Chennai** as its case study to develop reusable prompts that generate professional, friendly and conversion-focused website content.
 
-Design a reusable AI prompt framework that can generate clear, persuasive, website-ready copy for a real local business. The project demonstrates how structured prompts can produce:
+The goal is to create a practical AI website copywriting toolkit that can help businesses communicate their offerings, introduce their brand and encourage customer engagement.
 
-- Homepage copy
-- Services and menu descriptions
-- Conversion-focused calls to action
-- Consistent brand voice through tone testing
-- Documented prompt logic and quality checks
+**Project:** AI Website Copy Generator  
+**Case Study:** Writer's Café, Egmore, Chennai  
+**Industry:** Café / Restaurant  
+**Brand Voice:** Modern, Professional and Friendly  
+**AI Tool:** ChatGPT  
+**Repository:** FUTURE_PE_01
 
-## Selected business
+---
 
-| Field | Details |
-|---|---|
-| Business | Writer's Café |
-| Branch used for this case study | Egmore |
-| Category | Café / restaurant |
-| Location | Egmore, Chennai, Tamil Nadu, India |
-| Public website | https://writers.advantagefoods.in/ |
-| Working brand voice | Modern, professional and friendly, with a subtle creative/literary touch |
+## Business Selected
 
-The target audience and website conversion goals in this project are working marketing assumptions for the case study, not confirmed statements from the business.
+**Writer's Café – Egmore, Chennai**
 
-## Repository contents
+Writer's Café was selected as the case study for this project because it provides an opportunity to explore how AI can generate website content for a local café and restaurant.
+
+The project focuses on three main areas:
+
+- Introducing the business through homepage content.
+- Presenting its food and beverage offerings.
+- Encouraging visitors to explore the menu, visit the café or get in touch.
+
+The business information used in the project is based on publicly available sources. Details that have not been independently verified are identified for further confirmation.
+
+**Website:** https://writers.advantagefoods.in/
+
+*Note: This is an independent portfolio case study and does not imply an official partnership or endorsement by Writer's Café.*
+
+---
+
+## Project Objectives
+
+- Develop reusable AI prompts for website copywriting.
+- Generate structured website content for a real-world business.
+- Maintain a consistent brand voice across different website sections.
+- Improve AI-generated content through testing and prompt refinement.
+- Reduce unsupported information and inaccurate business claims.
+- Create website-ready copy that can be reviewed and adapted for practical use.
+
+---
+
+## Prompts Developed
+
+### Prompt 01 – Homepage Copy Generator
+
+Generates structured homepage content to introduce the business and create a strong first impression.
+
+**Key sections:**
+- Headlines and subheadlines
+- Business introduction
+- Menu and offerings overview
+- Customer experience content
+- Homepage calls to action
+
+### Prompt 02 – Services / Offerings Page Generator
+
+Generates a structured services or offerings page that helps visitors understand what the business provides.
+
+**Key sections:**
+- Offerings introduction
+- Menu categories
+- Customer-friendly descriptions
+- Customer experience section
+- Menu and visit calls to action
+
+### Prompt 03 – Website CTA Sections Generator
+
+Generates focused call-to-action sections that encourage visitors to take meaningful actions.
+
+**Key sections:**
+- Visit CTA
+- Menu / Offerings CTA
+- Contact CTA
+- Button labels and destinations
+- Conversion goals
+
+---
+
+## Prompt Engineering Logic
+
+Each prompt follows a structured approach:
+
+1. **Business Context:** Provides the business name, industry, location and relevant information.
+2. **Objective:** Defines the purpose of the website section.
+3. **Content Structure:** Specifies the sections and information to generate.
+4. **Brand Voice:** Maintains a consistent writing style.
+5. **Conversion Focus:** Encourages visitors to take relevant actions.
+6. **Quality Control:** Prevents fabricated details and unrelated information.
+7. **Output Requirements:** Ensures the generated content is organised and website-ready.
+
+Additional quality control rules were introduced across all three prompts to improve factual accuracy, relevance, clarity and consistency.
+
+---
+
+## Testing and Evaluation
+
+The prompts were initially tested using Writer's Café as the business context.
+
+The first testing round helped identify areas for improvement, including:
+
+- Unrelated business names and external search references.
+- Unverified products and menu items.
+- Unsupported business and customer experience claims.
+- Repetitive descriptions.
+- Unverified links and contact information.
+
+Based on these observations, additional quality control instructions were added to the reusable prompts.
+
+### Evaluation Files
+
+The `evaluation` folder contains individual testing reports for all three prompts:
+
+- `prompt-01-testing.md`
+- `prompt-02-testing.md`
+- `prompt-03-testing.md`
+
+These reports document the initial results, identified issues, prompt improvements and evaluation conclusions.
+
+**Current testing status:** Initial testing completed. Revised prompts require another testing round before final approval.
+
+---
+
+## Repository Structure
 
 ```text
-writers-cafe-ai-website-copy/
-├── README.md
+FUTURE_PE_01/
+│
 ├── prompts/
 │   ├── 01-homepage-prompt.md
 │   ├── 02-services-prompt.md
 │   └── 03-cta-prompt.md
+│
 ├── website-copy/
-│   ├── 01-homepage-copy.md
-│   ├── 02-services-copy.md
-│   └── 03-cta-copy.md
+│   ├── homepage.md
+│   ├── services.md
+│   └── ctas.md
+│
 ├── research/
-│   └── client-brief-and-sources.md
-└── evaluation/
-    └── tone-testing-and-quality-checks.md
+│   └── verification-notes.md
+│
+├── evaluation/
+│   ├── prompt-01-testing.md
+│   ├── prompt-02-testing.md
+│   └── prompt-03-testing.md
+│
+└── README.md
 ```
 
-## Workflow
-
-1. Select a real local business and review publicly available information.
-2. Prepare a client brief, separating verified facts from assumptions.
-3. Create a reusable homepage prompt and generate a first draft.
-4. Research the branch-specific menu and create a services prompt.
-5. Create a reusable CTA framework and generate Visit, Menu and Contact CTAs.
-6. Test different tones and refine the brand voice.
-7. Organise the prompts, outputs, research notes and evaluation in this repository.
+---
 
 ## Tools Used
 
-- **ChatGPT:** Used for prompt development, website copy generation, tone refinement and evaluation.
-- **GitHub:** Used to organise, document and publish the project repository.
+| Tool | Purpose |
+|---|---|
+| ChatGPT | Prompt development, content generation, testing and refinement |
+| GitHub | Version control, project organisation and documentation |
+| Markdown | Structuring prompts, generated copy and evaluation reports |
 
-## Prompt Engineering Logic
+---
 
-The project uses a structured prompt framework to generate website copy in three stages:
+## Expected Outcomes
 
-1. **Homepage Prompt:** Defines the business context, target audience, website objective and brand voice before generating the homepage sections and calls to action.
-2. **Services Prompt:** Uses verified business offerings to organise services into clear categories and create customer-focused descriptions.
-3. **CTA Prompt:** Creates three action-focused sections — Visit, Menu and Contact — with clear button labels and appropriate destinations.
+The project aims to demonstrate how structured prompt engineering can support:
 
-Each prompt includes writing instructions, output requirements and factual accuracy safeguards to reduce invented business information.
+- Consistent website copy generation.
+- Clear presentation of business offerings.
+- Customer-focused communication.
+- Conversion-oriented CTA writing.
+- Improved factual accuracy through prompt refinement.
+- Reusable AI workflows for other local businesses.
 
-## Testing and Evaluation
+---
 
-The generated copy was reviewed for:
+## Conclusion
 
-- Clarity and readability
-- Brand voice consistency
-- Customer-friendly language
-- Relevance to the selected business
-- Conversion-focused messaging
-- Factual accuracy and verification needs
+This project demonstrates a practical approach to using AI for website copywriting.
 
-The tone variations were compared qualitatively. The selected voice is modern, professional and friendly, with a subtle creative touch.
+By developing, testing and refining reusable prompts, the project explores how AI can help create structured, professional and customer-friendly website content.
 
-## Important publishing checks
+The three prompts form the foundation of a reusable website copywriting workflow that can be adapted to different local businesses with the appropriate verified business information.
 
-This repository contains AI-assisted draft copy. Before using it on a live business website:
+---
 
-- Confirm current menu items and availability with the Egmore branch.
-- Confirm the address, phone number, opening hours and contact channels.
-- Check every link and CTA destination.
-- Review all claims with the business.
-- Obtain permission before presenting the work as an official redesign or client engagement.
-
-## How to use this project
-
-You can reuse the prompts for another local business by replacing the business name, location, verified offerings, audience assumptions and conversion goals. Keep the factual safeguards in each prompt.
-
-## Project status
-
-The prompt framework, draft copy and qualitative tone evaluation are documented. This is a portfolio case study and has not been validated through live customer testing or conversion analytics.
+**Project Repository:** FUTURE_PE_01  
+**Case Study:** Writer's Café, Egmore, Chennai
