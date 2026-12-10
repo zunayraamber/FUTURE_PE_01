@@ -1,43 +1,93 @@
-# Services and Offerings Page – Writer's Café, Egmore
+# Writer's Café – Services and Offerings
 
-> Independent portfolio draft. Menu categories and examples were based on a public Egmore menu listing. Availability may change; verify with the branch before publication.
+**Business:** Writer's Café  
+**Location:** Egmore, Chennai  
+**Page:** Services / Offerings  
+**Brand Voice:** Modern, Professional and Friendly  
+**Version:** Revised Prompt Test – Round 2
 
-## A little something for every craving.
+---
 
-From breakfast favourites and baked treats to pizzas, pasta and refreshing drinks, explore the menu and find something you'll love.
+## 1. Page Headline
 
-## Explore our offerings
+# Explore the Menu at Writer's Café
 
-### Bakery & Pastries
-In the mood for something freshly baked? Explore bakery favourites and pastries to pair with your coffee or enjoy as a treat.
+### A Variety of Food and Drinks to Explore
 
-### Breakfast & Brunch
-Make your mornings a little more enjoyable with breakfast options such as French toast, pancakes, waffles and omelettes, as listed in the public menu.
+From bakery selections and breakfast options to pizzas, pasta, desserts and beverages, explore the menu categories at Writer's Café, Egmore.
 
-### Appetizers & Quick Bites
-Looking for a bite to start with? Explore the menu's selection of appetizers and quick bites.
+## 2. Our Offerings
 
-### Pizza & Main Course
-For a more filling meal, explore pizza and main-course options, including Detroit-style pizza listed on the Egmore menu.
+### Bakery
 
-### Pasta & Comfort Food
-When you're craving something comforting, take a look at the pasta and mac and cheese options listed on the menu.
+Explore the bakery section for baked treats and other bakery selections.
 
-### Desserts & Cakes
-Round off your visit with a sweet treat. Explore the listed pastries, cakes and dessert options.
+### Breakfast
 
-### Coffee & Beverages
-Pair your meal with coffee or explore the available cold beverages and thick shakes.
+Browse the breakfast category and discover the options available on the menu.
 
-## Find something you'll enjoy
+### Appetizers and Quick Bites
 
-Whether you're stopping by for breakfast, meeting friends or taking a break over coffee, explore the menu and plan your visit.
+Looking for something lighter? Explore the appetizers and quick-bite selections.
 
-**Primary CTA:** Explore Our Menu  
-**Secondary CTA:** Visit Writer's Café
+### Pizzas and Pasta
 
-## Verification notes
+Discover the pizza and pasta categories, including other listed main-course options.
 
-- Menu categories and examples are drawn from the public Egmore menu listing.
-- Menu availability, ingredients and prices have not been independently confirmed with the business.
-- Do not publish an item-specific claim until the branch confirms it is currently offered.
+### Burgers, Wraps and Sandwiches
+
+Explore burgers, wraps, sandwiches and other casual café meal options listed on the menu.
+
+### Main Courses
+
+Browse the main-course selections for a more filling meal.
+
+### Desserts and Cakes
+
+Make room for something sweet by exploring the dessert and cake categories.
+
+### Beverages
+
+Explore the café's beverage selection, including its listed coffee and cold-drink categories.
+
+*Individual items and current availability require confirmation.*
+
+## 3. More to Explore
+
+Whether you're looking for breakfast, a quick bite, a meal or something sweet, browse the menu to see the options listed for Writer's Café, Egmore.
+
+Specific availability should be confirmed with the café.
+
+## 4. Explore the Menu
+
+Want to see what's available?
+
+Browse the Writer's Café Egmore menu listing.
+
+**Primary Button:** Explore Our Menu
+
+**Destination:** Third-party menu listing. Confirm the current link before publication.
+
+## 5. Visit Writer's Café
+
+Planning a visit to Egmore?
+
+Find the café at:
+
+55/22, Dr. P.V. Cherian Crescent Road, Egmore, Chennai, Tamil Nadu 600008.
+
+**Primary Button:** Find Us in Egmore
+
+**Destination:** Directions link requires final confirmation.
+
+---
+
+## Verification Notes
+
+- Confirm current menu categories and individual items.
+- Confirm which offerings are currently available.
+- Verify the official menu URL.
+- Confirm facilities and customer experience details.
+- Test the directions link before publication.
+
+**Status:** Revised draft generated. Final business verification pending.
