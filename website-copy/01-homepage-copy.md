@@ -1,48 +1,83 @@
-# Homepage Copy – Writer's Café, Egmore
+# Writer's Café – Homepage Copy
 
-> Independent portfolio draft. Not official or business-approved copy. Verify all business details before publication.
+**Business:** Writer's Café  
+**Location:** Egmore, Chennai  
+**Page:** Homepage  
+**Brand Voice:** Modern, Professional and Friendly  
+**Version:** Revised Prompt Test – Round 2
 
-## Hero section
+---
 
-### Good food. Great coffee. A place to stay a little longer.
+## 1. Main Headline
 
-Whether you're stopping by for a quick coffee, enjoying a meal with friends or simply taking a break, Writer's Café welcomes you to slow down and enjoy the moment.
+# A Café for Good Food and Good Moments
 
-**Primary CTA:** Explore Our Menu  
-**Secondary CTA:** Find Us
+## 2. Supporting Subheadline
 
-## Discover Writer's Café
+From bakery favourites and comforting meals to desserts and refreshing beverages, discover a variety of options at Writer's Café, Egmore.
 
-Make time for good food, coffee and a relaxed café visit. Explore the menu, find something you love and enjoy a little time away from the everyday.
+## 3. About Writer's Café
 
-## Explore the menu
+Looking for a café in Egmore, Chennai?
 
-### Bakery & Desserts
-A selection of baked treats and sweet favourites to enjoy with your coffee or whenever you're in the mood for something sweet.
+Writer's Café brings together a varied food and beverage menu in a café setting.
 
-### Coffee & Beverages
-From coffee to refreshing drinks, find something to sip and enjoy during your visit.
+Whether you're planning a casual meal, meeting friends or taking a break during your day, explore the menu and find something that suits your visit.
 
-### Food & Dining
-Explore a varied menu with options across breakfast, quick bites and satisfying meals.
+## 4. Explore Our Offerings
 
-**CTA:** Discover the Menu
+### Bakery and Breakfast
 
-## Make time for a café break
+Explore bakery selections and breakfast options for a relaxed start to your day.
 
-Meeting friends, taking a break or simply looking for somewhere to enjoy a meal? Plan a visit to Writer's Café in Egmore.
+### Appetizers and Quick Bites
 
-**CTA:** Visit Writer's Café
+Browse appetizers and quick-bite categories for a snack or a lighter meal.
 
-## Closing CTA
+### Pizzas, Pasta and Main Courses
 
-### Your next café visit starts here.
+Discover the pizza, pasta and main-course categories available on the menu.
 
-Explore the menu and plan your visit to Writer's Café, Egmore.
+### Burgers, Wraps and Sandwiches
 
-**Primary CTA:** Explore Our Menu  
-**Secondary CTA:** Get Directions
+Explore familiar café meal categories for a casual lunch or quick bite.
 
-## Verification notes
+### Desserts and Beverages
 
-This draft deliberately avoids unverified prices, opening hours, customer testimonials and detailed product claims. Confirm the current menu and branch-specific experience before publishing.
+Complete your visit by exploring the dessert and beverage selections.
+
+*Specific menu items and availability should be confirmed before publication.*
+
+## 5. Your Next Café Break
+
+Whether you're stopping by for a quick bite or planning a meal with friends, explore the menu at Writer's Café, Egmore.
+
+Visit the café and discover the options available during your visit.
+
+## 6. Calls to Action
+
+**Primary CTA:** Find Us in Egmore
+
+**Secondary CTA:** Explore Our Menu
+
+## 7. Closing Section
+
+### Make Time for a Café Visit
+
+Planning to visit? Find Writer's Café in Egmore, Chennai, and explore the menu.
+
+**Button:** Get Directions
+
+**Button destination:** Requires final verification.
+
+---
+
+## Verification Notes
+
+- Confirm current menu categories and item availability.
+- Verify the official website content.
+- Confirm the café's unique brand and customer experience details.
+- Test the directions link before publication.
+- Confirm all business information with the branch.
+
+**Status:** Revised draft generated. Final business verification pending.
