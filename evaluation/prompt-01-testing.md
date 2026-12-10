@@ -50,3 +50,34 @@ The initial output demonstrated that the prompt could generate a structured home
 ## 6. Conclusion
 
 Prompt 01 demonstrates how AI can generate structured homepage content for a local business while allowing further refinement through prompt testing and iteration.
+---
+
+## 7. Revised Prompt Testing – Round 2
+
+**Testing status:** Completed
+
+The revised prompt was executed again using Writer's Café, Egmore, Chennai, as the business case study.
+
+### Improvements Observed
+
+- Generated content remained relevant to the specified business.
+- Unrelated business names and external search references were not included.
+- Unsupported individual menu items were avoided in the revised draft.
+- Missing or unverified details were identified for confirmation.
+- The output maintained a consistent modern, professional and friendly tone.
+
+### Remaining Improvements
+
+- More verified information about the café's brand identity would make the homepage more distinctive.
+- Current menu availability requires confirmation.
+- Official website content and directions need checking.
+- Business-specific customer experience claims require verification.
+
+### Final Assessment
+
+The revised prompt produced a more controlled and relevant homepage draft than the initial test.
+
+The additional quality control rules improved the relevance, clarity and factual reliability of the generated content.
+
+**Round 2:** Completed.  
+**Publication:** Final business verification pending.
