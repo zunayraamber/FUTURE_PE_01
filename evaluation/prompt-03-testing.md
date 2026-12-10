@@ -47,3 +47,35 @@ The initial output provides a useful CTA structure. The additional rules aim to 
 ## 6. Conclusion
 
 Prompt 03 demonstrates how AI can generate customer-focused website CTAs that encourage visitors to take meaningful actions while maintaining a consistent brand voice.
+---
+
+## 7. Revised Prompt Testing – Round 2
+
+**Testing status:** Completed
+
+The revised prompt was executed again using Writer's Café, Egmore, Chennai, as the business case study.
+
+### Improvements Observed
+
+- Each CTA had one clear conversion goal.
+- Button labels were specific and action-oriented.
+- Unverified destinations were identified for confirmation.
+- Third-party menu listings were distinguished from official business links.
+- Contact details were presented with a verification requirement.
+- The three CTAs maintained a consistent brand voice.
+
+### Remaining Improvements
+
+- The phone number requires direct confirmation with the business.
+- The Google Maps destination requires testing.
+- An official menu URL should be confirmed if available.
+- All button destinations must be tested before publication.
+
+### Final Assessment
+
+The revised prompt generated clearer and more focused CTA sections.
+
+The additional quality control rules improved the handling of contact information, links and conversion goals.
+
+**Round 2:** Completed.  
+**Publication:** Final business verification pending.
